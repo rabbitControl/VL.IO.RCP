@@ -69,12 +69,16 @@ namespace RCP
             var clientInfo = new InfoData();
             clientInfo.AppId = ApplicationId;
             clientInfo.AppVersion = "0.0";
-            clientInfo.RCPVersion = new Protocol.Version();
-            clientInfo.RCPVersion.Major = 1;
-            clientInfo.RCPVersion.Minor = 0;
-            clientInfo.HandshakeVersion = new Protocol.Version();
-            clientInfo.HandshakeVersion.Major = 1;
-            clientInfo.HandshakeVersion.Minor = 0;
+            clientInfo.RCPVersion = new Protocol.Version
+            {
+                Major = 1,
+                Minor = 0
+            };
+            clientInfo.HandshakeVersion = new Protocol.Version
+            {
+                Major = 1,
+                Minor = 0
+            };
             SendPacket(Pack(RcpTypes.PacketTypes.Info, clientInfo));
         }
 

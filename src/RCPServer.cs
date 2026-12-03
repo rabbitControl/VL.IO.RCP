@@ -3,6 +3,7 @@ using Microsoft.Extensions.Logging;
 using RCP.Parameters;
 using RCP.Protocol;
 using RCP.Types;
+using Stride.Core.Serialization.Serializers;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -165,14 +166,23 @@ namespace RCP
         public override void Update()
         {
             foreach (var id in FParamsToRemove)
+            {
+                FLog?.LogDebug("Removing Parameter: " + id.ToString());
                 SendToMultiple(Pack(RcpTypes.PacketTypes.Remove, id));
+            }
             FParamsToRemove.Clear();
 
             foreach (var parameter in FParams.Values)
                 if (parameter.OnlyValueChanged)
+                {
+                    FLog?.LogDebug("Sending UpdateValue...");
                     SendToMultiple(Pack(RcpTypes.PacketTypes.Updatevalue, parameter));
+                }
                 else if (parameter.IsDirty)
+                {
+                    FLog?.LogDebug("Sending Update...");
                     SendToMultiple(Pack(RcpTypes.PacketTypes.Update, parameter));
+                }
         }
         #endregion
 
@@ -218,18 +228,24 @@ namespace RCP
                     case RcpTypes.PacketTypes.Info:
                         {
                             var clientInfo = (packet.Data as InfoData);
-                            FLog?.LogInformation(clientInfo.ToString());
+                            FLog?.LogDebug("Received info pack from: " + senderId + ": " + clientInfo.ToString());
 
                             //answer with an info data packet
-                            var serverInfo = new InfoData();
-                            serverInfo.AppId = ApplicationId;
-                            serverInfo.AppVersion = "0.0";
-                            serverInfo.RCPVersion = new Protocol.Version();
-                            serverInfo.RCPVersion.Major = 1;
-                            serverInfo.RCPVersion.Minor = 0;
-                            serverInfo.HandshakeVersion = new Protocol.Version();
-                            serverInfo.HandshakeVersion.Major = 1;
-                            serverInfo.HandshakeVersion.Minor = 0;
+                            var serverInfo = new InfoData
+                            {
+                                AppId = ApplicationId,
+                                AppVersion = "0.0",
+                                RCPVersion = new Protocol.Version
+                                {
+                                    Major = 1,
+                                    Minor = 0
+                                },
+                                HandshakeVersion = new Protocol.Version
+                                {
+                                    Major = 1,
+                                    Minor = 0
+                                }
+                            };
 
                             var p = new Packet(RcpTypes.PacketTypes.Info);
                             p.Data = serverInfo;
@@ -262,10 +278,12 @@ namespace RCP
                     case RcpTypes.PacketTypes.Initialize:
                         {
                             var count = (int)packet.Data;
-                            FLog?.LogInformation("init requests: {0}", [ count ]);
+                            FLog?.LogDebug("Init request: {0}", [ count ]);
 
-                            var initPack = new Packet(RcpTypes.PacketTypes.Initialize);
-                            initPack.Data = Parameters.Count();
+                            var initPack = new Packet(RcpTypes.PacketTypes.Initialize)
+                            {
+                                Data = Parameters.Count()
+                            };
                             SendToOne(initPack, senderId);
                             
                             if (count == 0)
@@ -274,8 +292,10 @@ namespace RCP
                                 foreach (var param in FParams.Values)
                                 {
                                     param.ResetForInitialize();
-                                    var updatePack = new Packet(RcpTypes.PacketTypes.Update);
-                                    updatePack.Data = param;
+                                    var updatePack = new Packet(RcpTypes.PacketTypes.Update)
+                                    {
+                                        Data = param
+                                    };
                                     SendToOne(updatePack, senderId);
                                 }
                             }
@@ -309,8 +329,7 @@ namespace RCP
                 //Log?.Invoke("sending to multiple");
                 packet.Write(writer);
                 var bytes = stream.ToArray();
-                foreach (var transporter in FTransporters)
-                    transporter.SendToAll(bytes, exceptClientId);
+                SendToMultiple(bytes, exceptClientId);
             }
         }
 
@@ -319,7 +338,7 @@ namespace RCP
             using (var stream = new MemoryStream())
             using (var writer = new BinaryWriter(stream))
             {
-                FLog?.LogInformation("sending to multiple");
+                FLog?.LogInformation("Sending to multiple: " + BitConverter.ToString(bytes));
                 foreach (var transporter in FTransporters)
                     transporter.SendToAll(bytes, exceptClientId);
             }
@@ -330,9 +349,9 @@ namespace RCP
             using (var stream = new MemoryStream())
             using (var writer = new BinaryWriter(stream))
             {
-                //Log?.Invoke("sending to one");
                 packet.Write(writer);
                 var bytes = stream.ToArray();
+                FLog?.LogDebug("sending to: " + clientId + ": " + BitConverter.ToString(bytes));
                 foreach (var transporter in FTransporters)
                     transporter.SendToOne(bytes, clientId);
             }
