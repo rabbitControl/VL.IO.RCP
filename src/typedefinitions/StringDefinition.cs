@@ -39,12 +39,12 @@ namespace RCP.Types
 
         public override string ReadValue(KaitaiStream input)
         {
-            return "";//new RcpTypes.LongString(input).Data;
+            return Parser.ReadString(input); //new RcpTypes.LongString(input).Data;
         }
 
         public override void WriteValue(BinaryWriter writer, string value)
         {
-            RcpTypes.LongString.Write(value, writer);
+            writer.Write(Parser.AddStringBytes(value));
         }
 
         protected override void WriteOptions(BinaryWriter writer)
@@ -54,8 +54,8 @@ namespace RCP.Types
             if (IsChanged(TypeChangedFlags.StringRegexp))
             {
                 writer.Write((byte)RcpTypes.StringOptions.RegularExpression);
-                RcpTypes.TinyString.Write(FRegEx, writer);
-                writer.Write((byte)0);
+                writer.Write(Parser.AddStringBytes(FRegEx));
+                //writer.Write((byte)0);
             }
         }
 

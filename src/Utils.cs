@@ -105,7 +105,7 @@ public static class Parser
 
     public static Widgettype ReadWidgetId(KaitaiStream input, out bool optionsFollow)
     {
-        var widgetId = input.ReadUInt16();
+        var widgetId = input.ReadU2be();
         var widget = (Widgettype)(widgetId & ~32768);
         optionsFollow = (widgetId & 32768) == 0;
         //if (!Enum.IsDefined(typeof(RcpTypes.), option))
@@ -198,7 +198,7 @@ public static class Parser
         var wid = (ushort)widgetId;
         if (!optionsFollow)
             wid |= 32768;
-        return BitConverter.GetBytes(wid);
+        return BitConverter.GetBytes(wid).Reverse().ToArray();
     }
 
     //"big endian"
@@ -244,8 +244,9 @@ public static class Parser
     public static byte[] AddStringBytes(string value)
     {
         var bytes = new List<byte>();
-        bytes.AddRange(AddIntBytes(value.Length));
-        bytes.AddRange(Encoding.UTF8.GetBytes(value));
+        var stringBytes = Encoding.UTF8.GetBytes(value);
+        bytes.AddRange(AddIntBytes(stringBytes.Length));
+        bytes.AddRange(stringBytes);
 
         return bytes.ToArray();
     }
