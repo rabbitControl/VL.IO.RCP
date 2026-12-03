@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="KMNw2h8rVqBPw8wLj5oqH2" LanguageVersion="2025.7.4" Version="0.128">
-  <NugetDependency Id="FPn7jKjRVBSLhm5GIMR7T0" Location="VL.CoreLib" Version="2025.7.4" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="KMNw2h8rVqBPw8wLj5oqH2" LanguageVersion="2026.8.0-0447-g2a8f3414d4" Version="0.128">
+  <NugetDependency Id="FPn7jKjRVBSLhm5GIMR7T0" Location="VL.CoreLib" />
   <Patch Id="PplcvdvtWupLrsERG0V91V">
     <Canvas Id="ExGrqi5W2YCO3GKnTiJ7o7" DefaultCategory="IO.RCP" CanvasType="FullCategory">
       <!--
@@ -9852,7 +9852,7 @@
         </p:NodeReference>
         <Patch Id="VZghc2hWrOQMJtJTqww53V" IsGeneric="true">
           <Canvas Id="JEHLXkqskHLPV83cOK758T" CanvasType="Group">
-            <Node Bounds="249,367,461,602" Id="GMyHi1YlSFKMz92MS6aari">
+            <Node Bounds="249,367,461,609" Id="GMyHi1YlSFKMz92MS6aari">
               <p:NodeReference LastCategoryFullName="Primitive" LastDependency="Builtin">
                 <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
                 <CategoryReference Kind="Category" Name="Primitive" />
@@ -9862,7 +9862,7 @@
               <Patch Id="JlTQXXcg489LCFyrTq4gKc" ManuallySortedPins="true">
                 <Patch Id="Il0efM3sKoaLxN6nV8aK6D" Name="Create" ManuallySortedPins="true" />
                 <Patch Id="Kjj39BwHDDULlCUiPomTFz" Name="Then" ManuallySortedPins="true" />
-                <Node Bounds="293,387,405,562" Id="LW3CLxUtmqRL7KvAMHAqIs">
+                <Node Bounds="293,387,405,569" Id="LW3CLxUtmqRL7KvAMHAqIs">
                   <p:NodeReference LastCategoryFullName="Primitive" LastDependency="Builtin">
                     <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
                     <CategoryReference Kind="Category" Name="Primitive" />
@@ -9960,7 +9960,7 @@
                       <Pin Id="VVQnYRJhicRNjoc2SofwI6" Name="Output" Kind="StateOutputPin" />
                       <Pin Id="JYSk71aKTz0MkCD83IYKP1" Name="Readonly" Kind="InputPin" />
                     </Node>
-                    <Node Bounds="488,770,198,159" Id="SkWphZSwPkTNPUmTklaWGl">
+                    <Node Bounds="497,770,189,166" Id="SkWphZSwPkTNPUmTklaWGl">
                       <p:NodeReference LastCategoryFullName="Control" LastDependency="VL.CoreLib.vl">
                         <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
                         <CategoryReference Kind="Category" Name="Control" />
@@ -9970,7 +9970,7 @@
                         <Patch Id="HfCiMIJOGEXO0s6zKlLWOR" Name="Create" ManuallySortedPins="true" />
                         <Patch Id="EnBwvQ9ZchOODh55a8j5Ig" Name="Update" ManuallySortedPins="true" />
                         <Patch Id="LZoz6KWtwkRNbKxQahwIjt" Name="Dispose" ManuallySortedPins="true" />
-                        <Node Bounds="500,883,61,26" Id="J5msLpN0nkfLnYjP8YbIU3">
+                        <Node Bounds="509,890,61,26" Id="J5msLpN0nkfLnYjP8YbIU3">
                           <p:NodeReference LastCategoryFullName="IO.RCP.Parameters.Parameter" LastDependency="VL.IO.RCP.vl">
                             <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                             <CategoryReference Kind="ClassType" Name="Parameter" NeedsToBeDirectParent="true" />
@@ -11047,7 +11047,7 @@
           <Patch Id="NkVovVdd1iyLRXtFOzIYDQ" Name="Update">
             <Pin Id="CiTNabgMcGoM7qAkds51FB" Name="Input" Kind="InputPin" />
             <Pin Id="Cd7tkh6f1i3OY5XfmWD6Ey" Name="Channel" Kind="InputPin" />
-            <Pin Id="Ls3EJUcshbaPX6rDvsa01M" Name="Model" Kind="InputPin" />
+            <Pin Id="VZLN3cORKdHNk3Woa6uSqp" Name="Model" Kind="InputPin" />
             <Pin Id="AmiftEtJvcCOlz9xCl3Gp4" Name="Label" Kind="InputPin" />
             <Pin Id="UvRJLAdZp3JNulaKHYx1V6" Name="Description" Kind="InputPin" />
             <Pin Id="Ld4j5Yp4ttXNkBwKJZXI3O" Name="Tags" Kind="InputPin" />
@@ -14117,6 +14117,6 @@
   <PlatformDependency Id="RNicYtgZmIuNwri1lL895p" Location="System.Security.Cryptography.Primitives" />
   <PlatformDependency Id="QkWsOOgF5spMAJVUjz3mM8" Location="VL.Lang.dll" />
   <PlatformDependency Id="Cqhn16jf2boMzogyKch14l" Location="System.Runtime" />
-  <NugetDependency Id="IvZ9XCxWb3mOFXx0A52W7U" Location="VL.Core" Version="2025.7.4" />
-  <ProjectDependency Location="./src/RCPSharp.csproj" />
+  <NugetDependency Id="IvZ9XCxWb3mOFXx0A52W7U" Location="VL.Core" />
+  <ProjectDependency Id="RW9jCnYh94tLsmt44eCOIe" Location="./src/RCPSharp.csproj" />
 </Document>

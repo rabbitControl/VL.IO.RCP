@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="ABm5g4XGkgxOsBL4EPrgQS" LanguageVersion="2025.7.4" Version="0.128">
-  <NugetDependency Id="NTmKzOJVOE3N1wscY6TyiO" Location="VL.CoreLib" Version="2025.7.4" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="ABm5g4XGkgxOsBL4EPrgQS" LanguageVersion="2026.8.0-0447-g2a8f3414d4" Version="0.128">
+  <NugetDependency Id="NTmKzOJVOE3N1wscY6TyiO" Location="VL.CoreLib" />
   <Patch Id="RDy2WG6210xODABa4bOjq0">
     <Canvas Id="VAgv5KvQ2ayOFf0mFlabcH" DefaultCategory="Main" CanvasType="FullCategory" />
     <!--
@@ -67,7 +67,7 @@
             <Pin Id="PHAZZ9YiPOQNd1CM2zpV22" Name="Enabled" Kind="InputPin" />
           </Node>
           <Pad Id="O93UujAaFHqLfTWcmUayIO" Comment="Connection Count" Bounds="468,390,35,15" ShowValueBox="true" isIOBox="true" />
-          <Pad Id="VtpPhQZXUODNeYdbnK0sQw" Bounds="423,140,108,61" ShowValueBox="true" isIOBox="true" Value="TODO:&#xD;&#xA;- groups">
+          <Pad Id="VtpPhQZXUODNeYdbnK0sQw" Bounds="386,86,160,61" ShowValueBox="true" isIOBox="true" Value="TODO:&#xD;&#xA;- VL.IO.RCP is all red&#xD;&#xA;- groups">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -123,7 +123,7 @@
             <Pin Id="MzEPsaM3tmXPkznS0gYTys" Name="Result" Kind="OutputPin" />
           </Node>
           <Pad Id="P9VXFeWi8hJMwl81jg8Z4n" Comment="" Bounds="229,268,88,15" ShowValueBox="true" isIOBox="true" Value="192.168.2.168" />
-          <Pad Id="KDpo4MeQ1S6OR7JuFG47LA" Bounds="173,108,354,19" ShowValueBox="true" isIOBox="true" Value="https://github.com/rabbitControl/RCP/blob/1.0/Flow.md">
+          <Pad Id="KDpo4MeQ1S6OR7JuFG47LA" Bounds="172,45,354,19" ShowValueBox="true" isIOBox="true" Value="https://github.com/rabbitControl/RCP/blob/1.0/Flow.md">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -133,7 +133,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Pad Id="N0KxQUvlEF4NOVhRxBi2rm" Comment="Server Id" Bounds="677,401,124,15" ShowValueBox="true" isIOBox="true" />
-          <Pad Id="BwOjpC228ZePE1q6Aby0DF" Comment="Enabled" Bounds="777,270,35,35" ShowValueBox="true" isIOBox="true" Value="False">
+          <Pad Id="BwOjpC228ZePE1q6Aby0DF" Comment="Enabled" Bounds="777,270,35,35" ShowValueBox="true" isIOBox="true" Value="True">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="ImmutableTypeFlag" Name="Boolean" />
             </p:TypeAnnotation>
@@ -177,15 +177,6 @@
               <Choice Kind="TypeFlag" Name="Integer32" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="Pg3WPtyuHNxLf5nCeo8wIB" Bounds="173,58,194,19" ShowValueBox="true" isIOBox="true" Value="http://client.rabbitcontrol.cc/">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">9</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
           <Node Bounds="346,540,65,19" Id="Cvl9ehGWjl7Np1CjLNv4D3">
             <p:NodeReference LastCategoryFullName="IO.RCP" LastDependency="VL.IO.RCP.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
@@ -213,17 +204,21 @@
             <Pin Id="OYFEzAFCdT2NCogAW6zDmg" Name="Value" Kind="OutputPin" />
             <Pin Id="U3CJV7Xed1XLNDCwTWoxQp" Name="Author" Kind="InputPin" IsHidden="true" />
           </Node>
-          <Pad Id="RK0HoK5RMDbN9Roasx24wd" Comment="Label" Bounds="388,520,35,15" ShowValueBox="true" isIOBox="true" Value="fdg">
+          <Pad Id="RK0HoK5RMDbN9Roasx24wd" Comment="Label" Bounds="388,520,35,15" ShowValueBox="true" isIOBox="true" Value="a">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="IMAkUTkeSESQFSuo90X1ZM" Comment="" Bounds="368,430,35,15" ShowValueBox="true" isIOBox="true" Value="2.22">
+          <Pad Id="IMAkUTkeSESQFSuo90X1ZM" Comment="" Bounds="368,401,35,15" ShowValueBox="true" isIOBox="true" Value="4.15">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="ImmutableTypeFlag" Name="Float32" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="FO6k8vPK2LNONGEUHiOjBN" Comment="" Bounds="416,491,35,15" ShowValueBox="true" isIOBox="true" />
+          <Pad Id="FO6k8vPK2LNONGEUHiOjBN" Comment="" Bounds="416,491,35,15" ShowValueBox="true" isIOBox="true">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="Float32" />
+            </p:TypeAnnotation>
+          </Pad>
           <Pad Id="VGWyaXGKjtrOaMDX25KRQ1" Comment="Enabled" Bounds="180,371,35,35" ShowValueBox="true" isIOBox="true" Value="False">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="ImmutableTypeFlag" Name="Boolean" />
@@ -232,7 +227,7 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Toggle</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Bounds="615,492,156,178" Id="J9FjsKzVeEQLa9NuwBEcLg">
+          <Node Bounds="675,450,156,178" Id="J9FjsKzVeEQLa9NuwBEcLg">
             <p:NodeReference LastCategoryFullName="Control" LastDependency="VL.CoreLib.vl">
               <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
               <CategoryReference Kind="Category" Name="Control" />
@@ -242,42 +237,42 @@
               <Patch Id="LZN4kCbbTBnLCr2R54XvPR" Name="Create" ManuallySortedPins="true" />
               <Patch Id="E6NTAeo6HbxOfIuNISN8O5" Name="Update" ManuallySortedPins="true" />
               <Patch Id="UELiPcnPkrTLPx1qT2JN1g" Name="Dispose" ManuallySortedPins="true" />
-              <Node Bounds="627,631,65,19" Id="Q9i64jjS5VTNM5zd9xKiUB">
-                <p:NodeReference LastCategoryFullName="IO.RCP" LastDependency="VL.IO.RCP.vl">
-                  <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-                  <Choice Kind="ProcessAppFlag" Name="BindToRCP" />
-                </p:NodeReference>
-                <Pin Id="E3ZJGoPX6VPPi97FtZdwb8" Name="Node Context" Kind="InputPin" IsHidden="true" />
-                <Pin Id="K8s4I4tjtLzPiN60IbTVO8" Name="Input" Kind="InputPin" />
-                <Pin Id="U3N2qGhvRK6OJQcGLJv74d" Name="Channel" Kind="InputPin" />
-                <Pin Id="LVQQBWPc15TNFvqxlkS8hO" Name="Label" Kind="InputPin" DefaultValue="sdfwe" />
-                <Pin Id="FCeg5yZfzDjNUOAVaQPm6C" Name="Description" Kind="InputPin" IsHidden="true" />
-                <Pin Id="CbzNVRdyq0gPwge4ppSY24" Name="Tags" Kind="InputPin" IsHidden="true" />
-                <Pin Id="NAGIFrEreAEPtJBRlG12vH" Name="Order" Kind="InputPin" IsHidden="true" />
-                <Pin Id="V4Dr9o67QawN8oueDZZIii" Name="Read Only" Kind="InputPin" />
-              </Node>
-              <Node Bounds="647,560,53,19" Id="IXNnswbL9a2QaIZkAOsp2M">
-                <p:NodeReference LastCategoryFullName="Reactive" LastDependency="VL.CoreLib.vl">
-                  <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-                  <CategoryReference Kind="Category" Name="Reactive" NeedsToBeDirectParent="true" />
-                  <Choice Kind="ProcessAppFlag" Name="Channel" />
-                </p:NodeReference>
-                <Pin Id="Vi65JMZj8v7MmSXjqqwn6k" Name="Node Context" Kind="InputPin" IsHidden="true" />
-                <Pin Id="FVSN20Jkv4OPsrUETdrf7W" Name="Initial Value" Kind="InputPin" IsHidden="true" />
-                <Pin Id="USvH5Ot3awmPeALmFtQgQO" Name="Value" Kind="InputPin" />
-                <Pin Id="CQqQorRtNPjMPoxk6MR7fd" Name="Output" Kind="OutputPin" />
-                <Pin Id="Pa6rAcsR8MwMUf9MB7Ud4l" Name="Value" Kind="OutputPin" />
-                <Pin Id="JoLOz8we36RNaPfL555BBp" Name="Author" Kind="InputPin" IsHidden="true" />
-              </Node>
-              <Pad Id="FuUF8OLoFtcMcdhZRpgZxE" Comment="" Bounds="639,520,67,15" ShowValueBox="true" isIOBox="true" Value="text">
-                <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-                  <Choice Kind="ImmutableTypeFlag" Name="String" />
-                </p:TypeAnnotation>
-              </Pad>
-              <Pad Id="TVOADFQQ149NcvNz5XhEY0" Comment="" Bounds="705,610,35,15" ShowValueBox="true" isIOBox="true" />
             </Patch>
             <Pin Id="TZQ0n0BuvLJPbsPa99zgK3" Name="Node Context" Kind="InputPin" IsHidden="true" />
           </Node>
+          <Node Bounds="520,596,65,19" Id="Q9i64jjS5VTNM5zd9xKiUB">
+            <p:NodeReference LastCategoryFullName="IO.RCP" LastDependency="VL.IO.RCP.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="BindToRCP" />
+            </p:NodeReference>
+            <Pin Id="E3ZJGoPX6VPPi97FtZdwb8" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="K8s4I4tjtLzPiN60IbTVO8" Name="Input" Kind="InputPin" />
+            <Pin Id="U3N2qGhvRK6OJQcGLJv74d" Name="Channel" Kind="InputPin" />
+            <Pin Id="LVQQBWPc15TNFvqxlkS8hO" Name="Label" Kind="InputPin" DefaultValue="sdfwe" />
+            <Pin Id="FCeg5yZfzDjNUOAVaQPm6C" Name="Description" Kind="InputPin" IsHidden="true" />
+            <Pin Id="CbzNVRdyq0gPwge4ppSY24" Name="Tags" Kind="InputPin" IsHidden="true" />
+            <Pin Id="NAGIFrEreAEPtJBRlG12vH" Name="Order" Kind="InputPin" IsHidden="true" />
+            <Pin Id="V4Dr9o67QawN8oueDZZIii" Name="Read Only" Kind="InputPin" />
+          </Node>
+          <Node Bounds="540,525,53,19" Id="IXNnswbL9a2QaIZkAOsp2M">
+            <p:NodeReference LastCategoryFullName="Reactive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <CategoryReference Kind="Category" Name="Reactive" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Channel" />
+            </p:NodeReference>
+            <Pin Id="Vi65JMZj8v7MmSXjqqwn6k" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="FVSN20Jkv4OPsrUETdrf7W" Name="Initial Value" Kind="InputPin" IsHidden="true" />
+            <Pin Id="USvH5Ot3awmPeALmFtQgQO" Name="Value" Kind="InputPin" />
+            <Pin Id="CQqQorRtNPjMPoxk6MR7fd" Name="Output" Kind="OutputPin" />
+            <Pin Id="Pa6rAcsR8MwMUf9MB7Ud4l" Name="Value" Kind="OutputPin" />
+            <Pin Id="JoLOz8we36RNaPfL555BBp" Name="Author" Kind="InputPin" IsHidden="true" />
+          </Node>
+          <Pad Id="FuUF8OLoFtcMcdhZRpgZxE" Comment="" Bounds="532,485,67,15" ShowValueBox="true" isIOBox="true" Value="s">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="String" />
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="TVOADFQQ149NcvNz5XhEY0" Comment="" Bounds="598,575,40,17" ShowValueBox="true" isIOBox="true" />
         </Canvas>
         <Patch Id="Ss53y17hNtqLYOuGGfFrmN" Name="Create" />
         <Patch Id="AQW3lqAgYejMx3b4ExWyNX" Name="Update" />
@@ -302,20 +297,17 @@
         <Link Id="S1Ei4t2IoVQPx11H51ggmw" Ids="SUISWrJOqSAMB5TuzIZ4HH,KKKrYdTNvL1NhVnPoAtsP6" />
         <Link Id="M7kHbCa5D7eLGA6osU9Btn" Ids="UNQ9nObd1VdPR35tTIgRMo,ErPaNmp29xaLOZVzBqxOlr" />
         <Link Id="EeKZrR8VoadPJd8lcnLrSI" Ids="RK0HoK5RMDbN9Roasx24wd,De6gIhq77sHLcbYuLEANcf" />
-        <Link Id="Of4tn9ogSorLh7oALPkCuc" Ids="IMAkUTkeSESQFSuo90X1ZM,I1c4sfXndSfOQH3dGhNVoY" />
-        <Link Id="N2SOKbp0N5vPYCw4IiybRL" Ids="OYFEzAFCdT2NCogAW6zDmg,FO6k8vPK2LNONGEUHiOjBN" />
         <Link Id="UMmNrA3yQozPgeayqAt1qi" Ids="VGWyaXGKjtrOaMDX25KRQ1,Hs00FrU5jSGPCCpec56bx7" />
-        <Link Id="HxLnDb4LZDbNgtc6Kzv8A3" Ids="ReQphXTuZiFNhczzjWSmdz,GREMTgdU9BoOygwVdVTbcn" />
-        <Link Id="OmZRROn0bQyMWGeG5Kv7zt" Ids="ReQphXTuZiFNhczzjWSmdz,K8s4I4tjtLzPiN60IbTVO8" />
         <Link Id="KFp0ru9qJ4RQd7z6RZ9ZKA" Ids="CQqQorRtNPjMPoxk6MR7fd,U3N2qGhvRK6OJQcGLJv74d" />
         <Link Id="MGhqdjvWjntPZqTcKVbVXV" Ids="FuUF8OLoFtcMcdhZRpgZxE,USvH5Ot3awmPeALmFtQgQO" />
         <Link Id="SfGfYTkShtNO3LzMxY8F9C" Ids="Pa6rAcsR8MwMUf9MB7Ud4l,TVOADFQQ149NcvNz5XhEY0" />
+        <Link Id="N1nANaPUBD6O3otGWGJxet" Ids="ReQphXTuZiFNhczzjWSmdz,GREMTgdU9BoOygwVdVTbcn" />
+        <Link Id="DGAJbANbQPnOZTkFI67WEs" Ids="IMAkUTkeSESQFSuo90X1ZM,I1c4sfXndSfOQH3dGhNVoY" />
+        <Link Id="Q1Gyj1XmK80LJ396V3NL62" Ids="OYFEzAFCdT2NCogAW6zDmg,FO6k8vPK2LNONGEUHiOjBN" />
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="VQY6gogLrgxQcexcT4CI7w" Location="VL.IO.Websocket" Version="1.1.0" />
-  <ProjectDependency Id="H38XJBnOxHyOe97Ilu9iWC" Location="./csharp/HowToHandshakeUtils/HowToHandshakeUtils.csproj" />
   <PlatformDependency Id="JgmH0EnfIC2OAdoevsD7ro" Location="System.Runtime" />
   <PlatformDependency Id="AMEbe0392rCOypQjnVP5Ax" Location="System.Drawing" />
-  <NugetDependency Id="DaKHvGhPEp4L4yBxxpyG2J" Location="VL.IO.RCP" Version="0.0.0" />
+  <NugetDependency Id="DaKHvGhPEp4L4yBxxpyG2J" Location="VL.IO.RCP" />
 </Document>
